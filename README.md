@@ -198,15 +198,15 @@ NOTES
 
 ## Academic Submission Details
 
-**Project Title:** Girls Hostel Management System
-**Submitted By:** Sakshi
-**Enrollment Number:** 24326711021
-**Program:** Master of Computer Applications (MCA)
-**Session:** 2024-2026
-**Semester:** 4th Semester
-**Institution:** CIMAGE Center Of Digital Technology & Entrepreneurship, Patna
-**University:** Aryabhatta Knowledge University (AKU), Patna
-**Project Guide:** Dr. Amit Kumar Shukla Sir
-**Development Duration:** 31st March 2026 to 30th June 2026
+**Project Title:** Girls Hostel Management System<br/>
+**Submitted By:** Sakshi<br/>
+**Enrollment Number:** 24326711021<br/>
+**Program:** Master of Computer Applications (MCA)<br/>
+**Session:** 2024-2026<br/>
+**Semester:** 4th Semester<br/>
+**Institution:** CIMAGE Center Of Digital Technology & Entrepreneurship, Patna<br/>
+**University:** Aryabhatta Knowledge University (AKU), Patna<br/>
+**Project Guide:** Dr. Amit Kumar Shukla Sir<br/>
+**Development Duration:** 31st March 2026 to 30th June 2026<br/>
 
 This project is submitted as a partial fulfillment of the requirements for the award of the degree of **Master of Computer Applications (MCA)** under **Aryabhatta Knowledge University, Patna**.
